@@ -1,0 +1,19 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "report-builder-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/reportBuilder/ReportBuilderWebPart.js",
+          "manifest": "./src/webparts/reportBuilder/ReportBuilderWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "ReportBuilderWebPartStrings": "lib/webparts/reportBuilder/loc/{locale}.js",
+    "ControlStrings": "node_modules/@pnp/spfx-controls-react/lib/loc/{locale}.js"
+  }
+}

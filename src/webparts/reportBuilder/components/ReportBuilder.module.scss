@@ -1,0 +1,209 @@
+.reportBuilder{
+    font-family:"Segoe UI",sans-serif;
+    color:#201f1e;
+    background:#faf9f8;
+    border:1px solid #edebe9;
+    border-radius:8px;
+    padding:20px;
+}
+
+.headerRow{
+    display:flex;
+    align-items:flex-start;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:16px;
+    margin-bottom:16px;
+}
+
+.headerLeft{
+    display:flex;
+    flex-direction:column;
+    gap:4px;
+    min-width:260px;
+}
+
+.reportTitle{
+    font-size:20px;
+    font-weight:600;
+    margin:0;
+}
+
+.reportDescription{
+    font-size:13px;
+    color:#605e5c;
+    margin:0;
+}
+
+.reportSelector{
+    min-width:260px;
+}
+
+.toolbar{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    flex-wrap:wrap;
+    margin-bottom:16px;
+    padding-bottom:12px;
+    border-bottom:1px solid #edebe9;
+}
+
+.toolbarSpacer{
+    flex:1;
+}
+
+.viewToggle{
+    display:flex;
+    border:1px solid #c8c6c4;
+    border-radius:4px;
+    overflow:hidden;
+}
+
+.viewToggleBtn{
+    padding:6px 14px;
+    background:#fff;
+    border:none;
+    cursor:pointer;
+    font-size:13px;
+    color:#201f1e;
+
+    &.active{
+        background:#0078d4;
+        color:#fff;
+    }
+}
+
+.iconButton{
+    background:#fff;
+    border:1px solid #c8c6c4;
+    border-radius:4px;
+    padding:6px 12px;
+    font-size:13px;
+    cursor:pointer;
+    color:#201f1e;
+
+    &:hover{
+        background:#f3f2f1;
+    }
+
+    &:disabled{
+        opacity:0.5;
+        cursor:default;
+    }
+}
+
+.filterBar{
+    display:flex;
+    align-items:flex-end;
+    gap:16px;
+    flex-wrap:wrap;
+    margin-bottom:16px;
+    padding:12px;
+    background:#fff;
+    border:1px solid #edebe9;
+    border-radius:6px;
+}
+
+.filterControl{
+    min-width:180px;
+}
+
+.dateRangeControl{
+    display:flex;
+    gap:8px;
+}
+
+.clearFiltersBtn{
+    background:transparent;
+    border:none;
+    color:#0078d4;
+    cursor:pointer;
+    font-size:13px;
+    padding:6px 8px;
+    align-self:center;
+
+    &:hover{
+        text-decoration:underline;
+    }
+}
+
+.groupByRow{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    min-width:220px;
+}
+
+.chartContainer{
+    background:#fff;
+    border:1px solid #edebe9;
+    border-radius:6px;
+    padding:16px;
+}
+
+.tableWrapper{
+    background:#fff;
+    border:1px solid #edebe9;
+    border-radius:6px;
+    overflow:auto;
+    max-height:560px;
+}
+
+.reportTable{
+    width:100%;
+    border-collapse:collapse;
+    font-size:13px;
+
+    th{
+        position:sticky;
+        top:0;
+        background:#f3f2f1;
+        text-align:left;
+        padding:10px 12px;
+        font-weight:600;
+        border-bottom:1px solid #edebe9;
+        z-index:1;
+    }
+
+    td{
+        padding:8px 12px;
+        border-bottom:1px solid #f3f2f1;
+    }
+
+    tbody tr:hover{
+        background:#f3f9fd;
+    }
+}
+
+.groupCell{
+    font-weight:600;
+    color:#0078d4;
+}
+
+.subtotalRow{
+    background:#f3f2f1;
+    font-style:italic;
+
+    td{
+        border-top:1px solid #c8c6c4;
+    }
+}
+
+.grandTotalRow{
+    background:#deecf9;
+    font-weight:700;
+
+    td{
+        border-top:2px solid #0078d4;
+    }
+}
+
+.emptyState{
+    padding:48px;
+    text-align:center;
+    color:#605e5c;
+    background:#fff;
+    border:1px dashed #c8c6c4;
+    border-radius:6px;
+}

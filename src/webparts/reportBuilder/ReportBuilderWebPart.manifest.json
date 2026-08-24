@@ -1,0 +1,26 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx/client-side-web-part-manifest.schema.json",
+  "id": "5c774d92-ffb0-4638-a040-a6fc83233e16",
+  "alias": "ReportBuilderWebPart",
+  "componentType": "WebPart",
+
+  
+  "version": "*",
+  "manifestVersion": 2,
+
+  
+  "requiresCustomScript": false,
+  "supportedHosts": ["SharePointWebPart", "TeamsPersonalApp", "TeamsTab", "SharePointFullPage"],
+  "supportsThemeVariants": true,
+
+  "preconfiguredEntries": [{
+    "groupId": "5c03119e-3074-46fd-976b-c60198311f70", 
+    "group": { "default": "Advanced" },
+    "title": { "default": "ReportBuilder" },
+     "description": { "default": "Configurable report builder - source list, columns, filters, grouping and chart are all driven by SharePoint configuration lists" },
+    "officeFabricIconFontName": "ReportDocument",
+    "properties": {
+      "description": "ReportBuilder"
+    }
+  }]
+}
